@@ -1,0 +1,8 @@
+amount = int(input("Enter the amount:"))
+b = amount * (5/100)
+c = amount * (10/100)
+d = amount * (20/100)
+print(("",(amount)) [amount<2000], end = "")
+print(("",(amount-b)) [2000<amount<5000], end = "")
+print(("",(amount-c)) [5000<amount<10000], end = "")
+print(("",(amount-d)) [amount>10000], end = "")
